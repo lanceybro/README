@@ -1,12 +1,12 @@
 <div align="center">
 
-![div1](https://i.pinimg.com/736x/1a/4d/d4/1a4dd490042cc389f2bc695ba2b3b462.jpg)
+![div1](https://files.catbox.moe/dojcme.jpg)
 
 
 ══════════════════
 
 
-#### [syrup](https/github.com/@syrizzup) and [kar](https/github.com/@yourricee)
+#### [syrup](https/github.com/@syrizzup) and me and im sean bcus syrup hates me
 
 c+h is enc, even its not on my name . 
 
